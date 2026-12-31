@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="mn">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Нүүр | Khuvsgul Travel</title>
+    <style>
+        :root {
+            --main-color: #e2e8eb;
+            --text-color: #121330;
+            --button-color: #9c1b4a;
+        }
+
+        /* Reset */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        /* Үндсэн тохиргоо */
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #ffffff;
+            color: var(--text-color);
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background-color: var(--main-color);
+            padding: 20px;
+            display: block;
+            justify-content: center;
+        }
+
+        img,
+        video,
+        iframe {
+            max-width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+
+        /* header хэсэг */
+
+        header {
+            background-color: #ffffff;
+            display: flex;
+            justify-content: start;
+            gap: 30px;
+            position: sticky;
+            top: 0;
+            z-index: 1;
+        }
+
+        #logo {
+            width: 80px;
+            height: 60px;
+            margin: 30px 0px 30px 30px;
+
+        }
+
+        .ug {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+
+            font-size: 10px;
+            width: 100px;
+        }
+
+        #nav_ul {
+
+            width: 700px;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            align-items: center;
+            list-style-type: none;
+            font-size: 18px;
+            color: rgb(10, 3, 54);
+        }
+
+        #contact_button {
+            background-color: #181c72;
+            color: #ffffff;
+            padding: 10px 20px;
+            cursor: pointer;
+            transition: 0.3s ease;
+            font-size: 14px;
+            height: 40px;
+            border-radius: 15px;
+            margin-top: 30px;
+        }
+
+        header ul li a:hover,
+        header ul li a.active {
+            color: var(--text-color);
+            padding: 5px 10px;
+            border-bottom: 2px solid var(--text-color);
+        }
+
+        /* Үндсэн гол хэсэг буюу section доторх мэдээлэл */
+
+        section {
+            display: flex;
+            gap: 20px;
+            align-items: stretch;
+            height: 600px;
+            padding: 5px 8px;
+
+        }
+
+        aside {
+
+            flex: 0 0 300px;
+            background-color: #094952;
+            display: flex;
+            flex-direction: column;
+            padding: 15px;
+            gap: 12px;
+            border-radius: 15px;
+            color: #ffffff;
+        }
+
+        aside h2 {
+            font-size: 16px;
+            text-transform: uppercase;
+            opacity: 80%;
+        }
+
+        aside video {
+            width: 100%;
+            height: auto;
+            border-radius: 10px;
+            flex: 1;
+            min-height: 220px;
+            max-height: 420px;
+            object-fit: cover;
+        }
+
+        aside p {
+            font-size: 14px;
+            opacity: 80%;
+        }
+
+        article {
+            background-color: #094952;
+            background-image: url('images/hero.jpg');
+            padding-top: 100px;
+            padding-left: 50px;
+            flex: 1;
+            border-radius: 15px;
+            color: #ffffff;
+            opacity: 90%;
+            box-shadow: inset 200px 0px rgba(22, 17, 52, 0.59);
+            gap: 40px;
+            z-index: 0;
+        }
+
+        article h1 {
+            font-size: 40px;
+        }
+
+        article p {
+            font-size: 25px;
+        }
+
+        .nav button {
+            color: #ffffff;
+            font-size: 20px;
+            padding: 10px 10px;
+            border-radius: 10px;
+            background: var(--text-color);
+        }
+
+        .nav {
+            margin-top: 30px;
+            margin-bottom: 40px;
+        }
+
+        .stats {
+            display: flex;
+            gap: 40px;
+            bottom: 6px;
+            flex-direction: row-reverse;
+            position: absolute;
+            left: 55%;
+
+        }
+
+        .bichwer {
+            font-size: 18px;
+        }
+
+        .sec1 {
+
+            background-color: #094952;
+            border-radius: 15px;
+            padding: 5px 10px;
+            opacity: 70%;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <!-- ТОлгой хэсэг -->
+        <header>
+            <img src="images/logo.png" alt="logo" id="logo">
+            <div class="ug">
+                <h2>KHUVSGUL TRAVEL</h2>
+                <p>ХӨВСГӨЛ АЯЛАЛ</p>
+            </div>
+
+            <ul id="nav_ul">
+                <li><a href="index.html" class="active">НҮҮР</a></li>
+                <li><a href="marshrut.html">АЯЛАЛЫН МАРШРУТ</a></li>
+                <li><a href="uilchilgee.html">НЭМЭЛТ ҮЙЛЧИЛГЭЭ</a></li>
+                <li><a href="bidnii-tukhai.html">БИДНИЙ ТУХАЙ</a></li>
+            </ul>
+            <button id="contact_button">Холбоо барих</button>
+        </header>
+        <!-- Үндсэн гол хэсэг -->
+        <section>
+            <aside>
+                <h2>Сурталчилгааны бичлэг</h2>
+                <video src="videos/khuvsgul.mp4" poster="images/hero.jpg" controls></video>
+                <p>Хөвсгөл нуурын байгалийн үзэсгэлэн</p>
+            </aside>
+            <article>
+                <h1>ХӨВСГӨЛ АЯЛАЛ </h1>
+                <h1>ОНГОН БАЙГАЛИЙН</h1>
+                <h1>ГАЙХАМШИГ</h1>
+                <p>Цэнгэг нуур, тайга, соёлын өв</p>
+                <p>уламжлалтай танилцах аялал</p>
+                <div class="nav">
+                    <button>Аялал үзэх</button>
+                    <button>Дэлгэрэнгүй</button>
+                </div>
+                <div class="stats">
+                    <div class="sec1">
+                        <h3>100+</h3>
+                        <p class="bichwer">Маршрут</p>
+                    </div>
+                    <div class="sec1">
+                        <p class="bichwer">Орон нутгийн</p>
+                        <p class="bichwer">хөтөч</p>
+                    </div>
+                    <div class="sec1">
+                        <p class="bichwer">Хамгийн</p>
+                        <p class="bichwer">цэнгэг нуур</p>
+                    </div>
+                </div>
+            </article>
+        </section>
+        <div class="side">MM
+            <a href="https://www.facebook.com/" class="facebook"><img src="images/facebook.png" alt="facebook"></a>
+            <a href="zahialga.html" class="order">Захиалга өгөх</a>
+        </div>
+        <!-- Хөл хэсэг -->
+        <footer>
+            <div class="contact">
+                <h3>Холбоо барих мэдээлэл</h3>
+                <p>Утас: +976 9911-XXXX</p>
+                <p>И-мэйл: info@khuvsgultravel.mn</p>
+                <p>Хаяг: Хөвсгөл аймаг, Мөрөн хот</p>
+            </div>
+            <div class="gps">
+                <h3>Одоогийн байгаа газраас Хөвсгөл аймаг хүртэлх зам заадаг GPS</h3>
+                <iframe src="https://www.google.com/maps?q=Khuvsgul+Lake&amp;output=embed"
+                    title="GPS газрын зураг"></iframe>
+                <a href="https://www.google.com/maps/dir/?api=1&amp;destination=Khuvsgul+Lake">Чиглэл харах</a>
+            </div>
+        </footer>
+    </div>
+</body>
+
+</html>
